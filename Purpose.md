@@ -1,3 +1,3 @@
 # The Purpose
 
-The purpose of the Lopez Jr code is not only to write awesome code for an awesome robot in an awesome language, but also show other teams how to code in Python 3 with the RoboRIO. 
+The purpose of the Lopez Jr code is not only to write awesome code for an awesome robot in an awesome language, but also show other teams how to code in [Python](http://media.edge-online.com/wp-content/uploads/sites/117/oldfiles/ministrysillywalks.jpg) [3](https://blognumbers.files.wordpress.com/2010/09/3.jpg) with the [roboRIO](http://www.uwinfirst.com/wp-content/uploads/2013/08/roboRIO-Specification-Flyer-12.png). 
