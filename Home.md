@@ -1,1 +1,1 @@
-Woo, wiki! This may be messed with whenever I become bored.
+Woo, wiki! This may be messed with whenever I become bored. [YEAH, LINK](https://github.com/DenfeldRobotics4009/2015_Lopez_Jr/wiki/Purpose) 
