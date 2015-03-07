@@ -9,7 +9,7 @@ LET IT BE NOTED BY ALL THAT LINUX IS APPRECIATED BY ALL THREE.
 
 
 auxiliary-character -- 
-Majestically bearded programming mentor. Wrote libraries. Likes Lua and Closure.
+Majestic programming mentor. Wrote libraries. Likes Lua and Closure.
 
 
 ***
