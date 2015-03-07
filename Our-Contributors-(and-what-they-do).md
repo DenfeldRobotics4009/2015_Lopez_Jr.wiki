@@ -1,6 +1,12 @@
-This is a quick and simple outline of the code contributors. 
+This is a quick and simple outline of the code contributors, because boredom.
+
+***
+
 
 LET IT BE NOTED BY ALL THAT LINUX IS APPRECIATED BY ALL THREE.
+
+***
+
 
 auxiliary-character -- 
 Majestically bearded programming mentor. Wrote libraries. Likes Lua and Closure.
