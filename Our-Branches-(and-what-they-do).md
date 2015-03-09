@@ -9,7 +9,7 @@ The master branch is the latest & greatest working code branch, and is what we u
 ***
 
 
-The clean_code_testing branch is the branch that I started to clean partially out of boredom and partially out of a need for a cleaner system for our code. Definitely needs to happen, but also needs to be tested before use.
+The clean_code_testing branch is the branch that I started to clean partially out of boredom and partially out of a need for a cleaner system for our code. Definitely needs to happen. It's been tested in the sim, but should be run on Lopez Jr. before use in a match.
 
 ***
 
