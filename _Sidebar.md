@@ -1,1 +1,1 @@
-CUSTOM SIDEBAR, YEAH!
+[Visit our team site!](http://denfeldrobotics4009.org/)
