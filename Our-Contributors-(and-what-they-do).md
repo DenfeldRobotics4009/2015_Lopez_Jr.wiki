@@ -9,7 +9,7 @@ LET IT BE NOTED BY ALL THAT LINUX IS APPRECIATED BY ALL THREE.
 
 
 [https://github.com/auxiliary-character](auxiliary-character) -- 
-Majestic programming mentor. Wrote libraries. Likes [Lua](http://www.lua.org/) and [Clojure](http://clojure.org/).
+Majestic programming mentor. Wrote [libraries](http://whytoread.com/wp-content/uploads/2014/12/best-books.jpg). Likes [Lua](http://www.lua.org/) and [Clojure](http://clojure.org/).
 
 
 ***
