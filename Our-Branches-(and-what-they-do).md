@@ -9,7 +9,7 @@ The master [branch](http://i690.photobucket.com/albums/vv261/graphicsbydigiflare
 ***
 
 
-The clean_code_testing [branch](http://i690.photobucket.com/albums/vv261/graphicsbydigiflare/tree_branch_birds_size.jpg) is the [branch](http://i690.photobucket.com/albums/vv261/graphicsbydigiflare/tree_branch_birds_size.jpg) that I started to clean partially out of boredom and partially out of a need for a cleaner system for our code. Definitely needs to happen. It's been tested in the sim, but should be run on [Lopez Jr.](http://img4.wikia.nocookie.net/__cb20130716013056/rvb/images/6/67/Season_11_Lopez.png) before use in a match.
+The clean_code_testing [branch](http://i690.photobucket.com/albums/vv261/graphicsbydigiflare/tree_branch_birds_size.jpg) is the [branch](http://i690.photobucket.com/albums/vv261/graphicsbydigiflare/tree_branch_birds_size.jpg) that I started to clean partially out of boredom and partially out of a need for a cleaner system for our code. It has served its purpose.
 
 ***
 
