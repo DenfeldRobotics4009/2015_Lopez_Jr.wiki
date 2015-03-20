@@ -4,7 +4,7 @@ The Lopez Jr. code has 2 [branches](http://www.niffylux.com/components/com_virtu
 
 [-Master (master)](https://github.com/DenfeldRobotics4009/2015_Lopez_Jr)
 
-The master [branch](http://i690.photobucket.com/albums/vv261/graphicsbydigiflare/tree_branch_birds_size.jpg) is the latest & greatest working code [branch](http://i690.photobucket.com/albums/vv261/graphicsbydigiflare/tree_branch_birds_size.jpg), and is what we use & update at competitions. We know it works (for the moment).
+The master [branch](http://i690.photobucket.com/albums/vv261/graphicsbydigiflare/tree_branch_birds_size.jpg) is the latest & greatest working code [branch](http://i690.photobucket.com/albums/vv261/graphicsbydigiflare/tree_branch_birds_size.jpg), and is what we use & update at [competitions](http://www.usfirst.org/roboticsprograms/frc/regional-events). We know it works (for the moment).
 
 ***
 
