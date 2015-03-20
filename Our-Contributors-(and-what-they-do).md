@@ -15,8 +15,7 @@ Majestic programming mentor. Wrote [libraries](http://whytoread.com/wp-content/u
 ***
 
 [https://github.com/nikolojedison](nikolojedison) -- 
-Programmer student. Wrote code. Likes [peach-Os,](http://sweetlifeny.com/images/products/detail/peachrings.jpg) [uke](http://www.jenava.net/blog/wp-content/uploads/2010/07/330.jpg), and [Mountain Dew.](http://image-cdn.zap2it.com/images/mountain_dew-400-400.jpg)
-
+Programmer student. Wrote code. Doesn't always know what he's doing.
 
 ***
 
