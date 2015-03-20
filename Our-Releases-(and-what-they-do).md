@@ -7,11 +7,11 @@ Release 1.0
 ***
 Release 1.1.0
 
-[The second code release, written and tested @ the LSR]
-(https://github.com/DenfeldRobotics4009/2015_Lopez_Jr/releases/tag/1.1.0)
+[The second code release, ]
+(https://github.com/DenfeldRobotics4009/2015_Lopez_Jr/releases/tag/1.1.0)written and tested @ the LSR. First one with macros.
 
 ***
 Release 1.1.1
 
-[The third code release, written and tested partially @ the Central Illinois Regional.]
-(https://github.com/DenfeldRobotics4009/2015_Lopez_Jr/releases/tag/1.1.1)
+[The third code release, ]
+(https://github.com/DenfeldRobotics4009/2015_Lopez_Jr/releases/tag/1.1.1)written and tested at the Central Illinois Regional. First one with perfect macros.
