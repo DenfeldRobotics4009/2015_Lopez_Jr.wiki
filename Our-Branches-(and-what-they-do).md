@@ -9,7 +9,7 @@ The master [branch](http://i690.photobucket.com/albums/vv261/graphicsbydigiflare
 ***
 
 
-The clean_code_testing [branch](http://i690.photobucket.com/albums/vv261/graphicsbydigiflare/tree_branch_birds_size.jpg) is the [branch](http://i690.photobucket.com/albums/vv261/graphicsbydigiflare/tree_branch_birds_size.jpg) that I started to clean partially out of boredom and partially out of a need for a cleaner system for our code. It has served its purpose.
+The clean_code_testing [branch](http://i690.photobucket.com/albums/vv261/graphicsbydigiflare/tree_branch_birds_size.jpg) is the [branch](http://i690.photobucket.com/albums/vv261/graphicsbydigiflare/tree_branch_birds_size.jpg) that I started to [clean] (https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0CAQQjBw&url=http%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2F7%2F73%2FMr._Clean_logo.png&ei=iUUMVeO4BZewyASyqIKoDQ&bvm=bv.88528373,d.aWw&psig=AFQjCNEdzSCZwyQ7G0wa1dUoZ8sPEQO6YQ&ust=1426953990023369) partially out of boredom and partially out of a need for a [clean](https://www.google.com/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0CAQQjBw&url=http%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2F7%2F73%2FMr._Clean_logo.png&ei=iUUMVeO4BZewyASyqIKoDQ&bvm=bv.88528373,d.aWw&psig=AFQjCNEdzSCZwyQ7G0wa1dUoZ8sPEQO6YQ&ust=1426953990023369)er system for our code. It has served its purpose.
 
 ***
 
