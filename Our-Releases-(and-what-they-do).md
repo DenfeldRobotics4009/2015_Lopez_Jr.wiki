@@ -1,7 +1,7 @@
 ***
 Release 1.0
 
-[The first official code release.]
+[The first official code release,] popped up after Bag 'n Tag 2015.
 (https://github.com/DenfeldRobotics4009/2015_Lopez_Jr/releases/tag/v1.0.0)
 
 ***
