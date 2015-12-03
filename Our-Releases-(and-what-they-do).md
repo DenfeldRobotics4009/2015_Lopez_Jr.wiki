@@ -19,3 +19,8 @@ Release 1.1.2
 
 [The fourth code release, ]
 (https://github.com/DenfeldRobotics4009/2015_Lopez_Jr/releases/tag/1.1.2)final from the Central Illinois Regional. Mostly bugfixes and stuff.
+***
+Release 1.1.3
+
+[The fifth (and possibly final) code release, ]
+(https://github.com/DenfeldRobotics4009/2015_Lopez_Jr/releases/tag/v1.1.3)released Fall 2015 after fixing some minor issues and participating in the second Gitchi-Gummi Mini Regional.
